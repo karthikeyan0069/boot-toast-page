@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bootstrap Toast Project</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+  <!-- JS -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-4 text-center">
+
+  <h2 class="mb-4">🔔 Bootstrap Toast Project</h2>
+
+  <!-- Button -->
+  <button class="btn btn-primary mb-3" id="showToast">
+    Show Toast
+  </button>
+
+</div>
+
+<!-- Toast Container -->
+<div class="container">
+
+  <!-- 1. Basic Toast -->
+  <div class="toast" data-autohide="false">
+    <div class="toast-header">
+      <strong class="mr-auto text-primary">Notification</strong>
+      <small>Just now</small>
+      <button type="button" class="ml-2 mb-1 close" data-dismiss="toast">&times;</button>
+    </div>
+    <div class="toast-body">
+      This is a basic toast message.
+    </div>
+  </div>
+
+  <!-- 2. Auto-hide Toast -->
+  <div class="toast mt-3" data-delay="3000">
+    <div class="toast-header">
+      <strong class="mr-auto text-success">Success</strong>
+      <small>2 sec ago</small>
+      <button type="button" class="ml-2 mb-1 close" data-dismiss="toast">&times;</button>
+    </div>
+    <div class="toast-body">
+      This toast will auto hide after 3 seconds.
+    </div>
+  </div>
+
+</div>
+
+<!-- Script -->
+<script>
+$(document).ready(function(){
+  $("#showToast").click(function(){
+    $('.toast').toast('show');
+  });
+});
+</script>
+
+</body>
+</html>
